@@ -1,1 +1,1 @@
-The FEModel3D object defines and analyzes a finite element model.
+The FEModel3D class contains all the methods necessary to generate a finite element model.
