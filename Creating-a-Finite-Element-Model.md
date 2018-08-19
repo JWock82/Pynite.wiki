@@ -1,0 +1,1 @@
+The FEModel3D object defines and analyzes a finite element model.
