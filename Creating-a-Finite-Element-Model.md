@@ -59,3 +59,20 @@ Example:
     myModel.AddMember('M1','N2','N1',30000,10000,100,100,50,10)
     myModel.AddMember('M2','N3','N1',30000,10000,100,100,50,10)
     myModel.AddMember('M3','N4','N1',30000,10000,100,100,50,10)
+
+# Adding Supports to a Model
+Use the `DefineSupports` method to define supports.
+
+Syntax:
+
+    DefineSupport(Node, SupportX=False, SupportY=False, SupportZ=False, SupportRX=False, SupportRY=False, SupportRZ=False)
+    
+    """
+    Node : string = Name of the node to apply supports to
+    SupportX : boolean = A flag indicating whether the node is supported in the global X direction (default = False)
+    SupportY : boolean = A flag indicating whether the node is supported in the global Y direction (default = False)
+    SupportZ : boolean = A flag indicating whether the node is supported in the global Z direction (default = False)
+    SupportRX : boolean = A flag indicating whether the node is supported for rotation about the global X axis (default = False)
+    SupportRY : boolean = A flag indicating whether the node is supported for rotation about the global Y axis (default = False)
+    SupportRZ : boolean = A flag indicating whether the node is supported for rotation about the global Z axis (default = False)
+    """
