@@ -16,6 +16,7 @@ Example:
 Nodes can be added to an existing model using the `FEModel3D.AddNode` method:
 
 Syntax:
+
     FEModel3D.AddNode(Name, X, Y, Z)
     """   
     Name = string: A unique node name
