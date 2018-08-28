@@ -39,7 +39,7 @@ Members can be added to a model using the `AddMember` method.
 
 Syntax:
 
-    AddMember(Name, iNode, jNode, E, G, Iy, Iz, J, A):
+    AddMember(Name, iNode, jNode, E, G, Iy, Iz, J, A)
     
     """
     Name : string = A unique member name
