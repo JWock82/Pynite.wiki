@@ -20,10 +20,10 @@ Syntax:
     FEModel3D.AddNode(Name, X, Y, Z)
 
     """   
-    Name = string: A unique node name
-    X = number: The node's global X-coordinate
-    Y = number: The node's global Y-coordinate
-    Z = number: The node's global Z-coordinate
+    Name : string = A unique node name
+    X : number = The node's global X-coordinate
+    Y : number = The node's global Y-coordinate
+    Z 👍  number = The node's global Z-coordinate
     """
 
 Example:
@@ -33,3 +33,29 @@ Example:
     myModel.AddNode('N2',0,0,0)  
     myModel.AddNode('N3',100,0,-100)  
     myModel.AddNode('N4',100,-100,0)
+
+# Adding Members to a Model
+Members can be added to a model using the `AddMember` method.
+
+Syntax:
+
+    AddMember(Name, iNode, jNode, E, G, Iy, Iz, J, A):
+    
+    """
+    Name : string = A unique member name
+    iNode : string = The name of the node at the start of the member
+    jNode : string = The name of the node at the end of the member
+    E : number = The modulus of elasticity of the member
+    G : number = The shear modulus of the member
+    Iy : number = The y-axis (weak-axis) moment of inertia of the member
+    Ix : number = The x-axis (strong-axis) moment of inertia of the member
+    J : number = The polar moment of inertia of the member
+    A : number = The cross-sectional area of the member
+    """
+
+Example:
+
+    # Add members to the model
+    myModel.AddMember('M1','N2','N1',30000,10000,100,100,50,10)
+    myModel.AddMember('M2','N3','N1',30000,10000,100,100,50,10)
+    myModel.AddMember('M3','N4','N1',30000,10000,100,100,50,10)
