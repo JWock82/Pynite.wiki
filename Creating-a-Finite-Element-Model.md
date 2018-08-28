@@ -23,7 +23,7 @@ Syntax:
     Name : string = A unique node name
     X : number = The node's global X-coordinate
     Y : number = The node's global Y-coordinate
-    Z :  number = The node's global Z-coordinate
+    Z : number = The node's global Z-coordinate
     """
 
 Example:
