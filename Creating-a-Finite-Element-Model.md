@@ -11,4 +11,4 @@ Nodes can be added to an existing model using the FEModel3D.AddNode(Name, X, Y, 
 Example:
 
 `myModel.AddNode('N1', 0, 0, 0)`
-`myModel.AddNode('N2', 10, 0, 0)'
+`myModel.AddNode('N2', 10, 0, 0)`
