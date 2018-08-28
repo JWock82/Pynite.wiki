@@ -104,6 +104,6 @@ Syntax:
 
 Example:
 
-# Add nodal loads to the model
-myModel.AddNodeLoad('N1','FY',-50)
-myModel.AddNodeLoad('N1','MX',-1000)
+    # Add nodal loads to the model
+    myModel.AddNodeLoad('N1','FY',-50)
+    myModel.AddNodeLoad('N1','MX',-1000)
