@@ -69,10 +69,10 @@ Syntax:
     
     """
     Node : string = Name of the node to apply supports to
-    SupportX : boolean = A flag indicating whether the node is supported in the global X direction (default = False)
-    SupportY : boolean = A flag indicating whether the node is supported in the global Y direction (default = False)
-    SupportZ : boolean = A flag indicating whether the node is supported in the global Z direction (default = False)
-    SupportRX : boolean = A flag indicating whether the node is supported for rotation about the global X axis (default = False)
-    SupportRY : boolean = A flag indicating whether the node is supported for rotation about the global Y axis (default = False)
-    SupportRZ : boolean = A flag indicating whether the node is supported for rotation about the global Z axis (default = False)
+    SupportX : boolean = Indicates whether the node is supported against translation in the global X direction (default = False)
+    SupportY : boolean = Indicates whether the node is supported against translation in the global Y direction (default = False)
+    SupportZ : boolean = Indicates whether the node is supported against translation in the global Z direction (default = False)
+    SupportRX : boolean = Indicates whether the node is supported against rotation about the global X axis (default = False)
+    SupportRY : boolean = Indicates whether the node is supported against rotation about the global Y axis (default = False)
+    SupportRZ : boolean = Indicates whether the node is supported against rotation about the global Z axis (default = False)
     """
