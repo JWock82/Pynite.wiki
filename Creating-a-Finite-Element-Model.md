@@ -89,7 +89,8 @@ Use the `AddNodeLoad` method to add nodal loads to a model.
 
 Syntax:
 
-    AddNodeLoad(self, Node, Direction, Load):
+    AddNodeLoad(self, Node, Direction, Load)
+
     """
     Node : string = The name of the node where the load is being applied
     Direction : string = The direction the load is being applied in. Must be one of the following values:
