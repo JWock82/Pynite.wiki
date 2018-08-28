@@ -76,3 +76,34 @@ Syntax:
     SupportRY : boolean = Indicates whether the node is supported against rotation about the global Y axis (default = False)
     SupportRZ : boolean = Indicates whether the node is supported against rotation about the global Z axis (default = False)
     """
+
+Example:
+
+    # Add supports to the model
+    myModel.DefineSupport('N2', True, True, True, True, True, True)
+    myModel.DefineSupport('N3', True, True, True, True, True, True)
+    myModel.DefineSupport('N4', True, True, True, True, True, True)
+
+# Adding Nodal Loads to a Model
+Use the `AddNodeLoad` method to add nodal loads to a model.
+
+Syntax:
+
+    AddNodeLoad(self, Node, Direction, Load):
+    """
+    Node : string = The name of the node where the load is being applied
+    Direction : string = The direction the load is being applied in. Must be one of the following values:
+        'FX' = Force in the global X-direction
+        'FY' = Force in the global Y-direction
+        'FZ' = Force in the global Z-direction
+        'MX' = Moment about the global X-axis
+        'MY' = Moment about the global Y-axis
+        'MZ' = Moment about the global Z-axis
+    Load : number = The magnitude (value) of the load
+    """
+
+Example:
+
+# Add nodal loads to the model
+myModel.AddNodeLoad('N1','FY',-50)
+myModel.AddNodeLoad('N1','MX',-1000)
