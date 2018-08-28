@@ -20,9 +20,9 @@ Syntax:
     FEModel3D.AddNode(Name, X, Y, Z)
     """   
     Name = string: A unique node name
-    # X = number: The node's global X-coordinate
-    # Y = number: The node's global Y-coordinate
-    # Z = number: The node's global Z-coordinate
+    X = number: The node's global X-coordinate
+    Y = number: The node's global Y-coordinate
+    Z = number: The node's global Z-coordinate
     """
 
 Example:
