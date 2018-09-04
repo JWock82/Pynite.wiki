@@ -10,7 +10,7 @@ Use the `FEModel3D` class to create finite element models.
 
 Example:
 
-    myModel = PyNite.FEModel3D()
+    myModel = FEModel3D()
 
 # Adding Nodes to a Model
 Nodes can be added to an existing model using the `FEModel3D.AddNode` method:
