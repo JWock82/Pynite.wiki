@@ -1,9 +1,9 @@
 # Importing PyNite
-Import PyNite like you would any other Python library.
+Import PyNite like you would any other Python library. The FEModel3D class is where all of the work will take place.
 
 Example:
 
-    import PyNite
+    from PyNite import FEModel3D()
 
 # Creating a Model
 Use the `FEModel3D` class to create finite element models.
