@@ -1,5 +1,5 @@
 # Importing PyNite
-Import PyNite like you would any other Python library. The FEModel3D class is where all of the work will take place.
+Import PyNite like you would any other Python library. The `FEModel3D` class is where all of the work will take place.
 
 Example:
 
