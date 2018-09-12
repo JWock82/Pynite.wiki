@@ -15,8 +15,8 @@ Once you've retrieved a member you can use the `Moment`, `Shear`, `Deflection`, 
 
 Examples:
 
-    # Plotting the moment diagram for member "M3"
-    myModel.GetMember("M3").PlotMoment()
+    # Plotting the local z-direction moment diagram for member "M3"
+    myModel.GetMember("M3").PlotMoment("Mz")
 
-    # Getting the local deflection of member "M2" at 3 units from its starting point
-    myModel.GetMember("M2").Deflection(3)
+    # Getting the local deflection of member "M2" in the local y-direction at 3 units from its starting point
+    myModel.GetMember("M2").Deflection("dy", 3)
