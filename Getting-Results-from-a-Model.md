@@ -13,7 +13,10 @@ The `FEModel3D` class stores members in a private list. The order of the members
 
 Once you've retrieved a member you can use the `Moment`, `Shear`, `Deflection`, `MaxMoment`, `MaxShear`, `PlotMoment`, `PlotShear`, and `PlotDeflection` methods to obtain individual member results.
 
-Example:
+Examples:
 
     # Plotting the moment diagram for member "M3"
     myModel.GetMember("M3").PlotMoment()
+
+    # Getting the local deflection of member "M2" at 3 units from its starting point
+    myModel.GetMember("M2").Deflection(3)
