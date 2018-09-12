@@ -9,6 +9,6 @@ Example:
     myModel.Analyze()
 
 # Getting Member Results
-The `FEModel3D` class stores members in a private list. The order of the members in this list is the order in which you added the members. It would be difficult to track and find the member you're interested in if you used this list, especially on larger models. Instead, the `FEModel3D` provides a `GetMember` function to retrieve members from the model by the name you gave them when you created them.
+The `FEModel3D` class stores members in a private list. The order of the members in this list is the order in which you added the members. It would be difficult to track and find the member you're interested in if you used this list, especially on larger models. Instead, the `FEModel3D` class provides a `GetMember` function to retrieve members from the model by the name you gave them when you created them.
 
 Once you've retrieved a member you can use the `Moment`, `Shear`, `Deflection`, `MaxMoment`, `MaxShear`, `PlotMoment`, `PlotShear`, and `PlotDeflection` methods to obtain individual member results.
