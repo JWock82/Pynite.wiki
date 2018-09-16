@@ -1,5 +1,5 @@
 # Importing PyNite
-Once you've downloaded the PyNite folder into you python path, import PyNite like you would any other Python library. At this point of development, the `FEModel3D` class contains everything you need to import.
+Once you've downloaded the PyNite folder into your python path, import PyNite like you would any other Python library. At this point of development, the `FEModel3D` class contains everything you need to import.
 
 Example:
 
