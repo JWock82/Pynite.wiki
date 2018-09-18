@@ -8,6 +8,17 @@ Example:
 
     myModel.Analyze()
 
+# Getting Node Results
+The `FEModel3D` class stores nodes in a private list. The order of the nodes in this list is the order in which you added the nodes. It would be difficult to track and find the node you're interested in if you used this list, especially on larger models. Instead, the `FEModel3D` class provides a `GetNode` function to retrieve nodes from the model by the name you gave them when you created them.
+
+Once you've retrieved a node you can access its reactions and displacements as node class attributes.
+
+Examples:
+
+    # Printing the Y-reaction and the reaction moment about the Z-axis at nodes "N2" and "N3" respectively
+    print(myModel.GetNode("N2").RxnFY)
+    print(myModel.GetNode("N3").RxnMZ)
+
 # Getting Member Results
 The `FEModel3D` class stores members in a private list. The order of the members in this list is the order in which you added the members. It would be difficult to track and find the member you're interested in if you used this list, especially on larger models. Instead, the `FEModel3D` class provides a `GetMember` function to retrieve members from the model by the name you gave them when you created them.
 
