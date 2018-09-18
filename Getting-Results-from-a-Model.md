@@ -1,7 +1,7 @@
 # Model Validation
 PyNite does not do any internal model checks at this point. All responsibility for the correctness of a model is with the user at this point.
 
-A very common modeling error is to leave nodal degrees of freedom untethered to anything. Remember that every degree of freedom (three translations and three rotations) at every node needs to be restrained by either a member's stiffness or a support to prevent local instabilities. For example, if a node is attached to members all having hinged ends, the node is free to spin, and therefore unstable. If you were to apply a moment at that node, where would it go? At least one of the members must be fixed to the node to prevent it from spinning.
+A very common modeling error is to leave nodal degrees of freedom untethered to anything. Remember that every degree of freedom (three translations and three rotations) at every node needs to be restrained by either a member's stiffness or a support to prevent local instabilities. For example, if a node is attached to members all having hinged ends, the node is free to spin, and therefore unstable. If you were to apply a moment at that node, where would it go? At least one of the members must be fixed to the node to prevent the node from spinning.
 
 # Analyzing a Model
 Once a model is complete you can call the `Analyze` method to analyze it. Keep in mind the responsibility for correctness of a model is with the user. Errors will occur if the model is incorrect or unstable in any way.
