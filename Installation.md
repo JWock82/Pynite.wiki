@@ -1,5 +1,6 @@
 # Installing with pip
 PyNite can be installed from the command line using pip as follows:
+
 `$ pip install PyNiteFEA`
 
 # Installing without pip
