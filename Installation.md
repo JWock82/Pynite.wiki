@@ -1,5 +1,5 @@
 # Installing with pip
-You can use pip to install most recent PyNite package available on PyPI. The PyPI package is updated less frequently than the version available on GitHub, but it will usually have fewer bugs, as it goes through testing and debugging before being uploaded to PyPI. PyNite can be installed from the command line using pip as follows:
+You can use pip to install the most recent PyNite package available on PyPI. The PyPI package is updated less frequently than the version available on GitHub, but it will usually have fewer bugs, as it goes through testing and debugging before being uploaded to PyPI. the PyPI package may not yet have all the features described on this wiki. PyNite can be installed from the command line using pip as follows:
 
 `$ pip install PyNiteFEA`
 
